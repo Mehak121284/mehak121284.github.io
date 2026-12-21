@@ -1,8 +1,14 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <title>Mehak Imran 81262 | Amazon Affiliate Book Store</title>
     <meta name="description" content="A selection of hand-picked quality books from Amazon to enhance your web design, web development, and digital business skills.">
@@ -10,6 +16,15 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Outfit', sans-serif;
+            }
+
+            h1, h2, h3, h4, h5, h6 {
+                font-family: 'Playfair Display', serif;
+            }
+        }
 
         .site-nav {
             @apply relative z-50 w-full;
@@ -20,7 +35,7 @@
         }
 
         .site-nav-bar {
-            @apply flex w-full items-center justify-between gap-8 px-8 py-4 md:px-12 xl:px-24;
+            @apply flex w-full items-center justify-between gap-8 px-4 py-4 md:px-6 xl:px-8;
         }
 
         .site-nav-logo {
@@ -77,7 +92,6 @@
         }
 
         @layer components {
-
             .hero {
                 @apply flex w-full items-center px-8 py-16 md:px-12 md:pt-12 md:pb-14 py-14 xl:px-24;
             }
@@ -100,7 +114,6 @@
         }
 
         @layer components {
-
             .four-col {
                 @apply w-full px-8 pt-12 pb-12 lg:px-12 xl:pt-16 xl:pb-16;
             }
@@ -204,7 +217,6 @@
         }
 
         @layer components {
-
             .site-footer {
                 @apply w-full;
             }
@@ -259,22 +271,27 @@
                 @apply mx-auto max-w-6xl;
             }
         }
-
     </style>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="../assets/img/favicons/site.webmanifest">
+
 </head>
 
 <body>
 
     <!-- Navigation -->
-    <nav class="site-nav bg-slate-900" aria-label="Main">
+    <nav class="site-nav bg-[#24113A]" aria-label="Main">
 
         <div class="site-nav-bar">
 
-            <a class="site-nav-logo" href="/dorset/projects-ui/project-store/">
-                <img src="../assets/img/logo-white.png" alt="Mehak Imran">
+            <a class="site-nav-logo" href="../index.html">
+                <img src="../assets/img/mi-logo.png" alt="Mehak Imran">
             </a>
 
-            <button type="button" class="site-nav-toggle text-slate-300"
+            <button type="button" class="site-nav-toggle text-[#F8F7FC]"
                 aria-expanded="false" aria-controls="site-nav-menu" aria-label="Menu">
 
                 <svg class="site-nav-icon-open" xmlns="http://www.w3.org/2000/svg"
@@ -293,27 +310,27 @@
 
             </button>
 
-            <ul id="site-nav-menu" class="site-nav-menu bg-slate-900">
+            <ul id="site-nav-menu" class="site-nav-menu bg-[#24113A]">
 
                 <li>
-                    <a class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300"
-                        href="/dorset/projects-ui/project-store/">HOME</a>
+                    <a class="site-nav-link text-[#F8F7FC] hover:text-[#A78BFA] aria-[current=page]:text-[#A78BFA]"
+                        href="../index.html">HOME</a>
                 </li>
 
                 <li>
                     <a href="../portfolio/index.html"
-                        class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300">PORTFOLIO</a>
+                        class="site-nav-link text-[#F8F7FC] hover:text-[#A78BFA] aria-[current=page]:text-[#A78BFA]">PORTFOLIO</a>
                 </li>
 
                 <li>
                     <a aria-current="page"
-                        class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300"
-                        href="/dorset/projects-ui/project-store/sample/">STORE</a>
+                        class="site-nav-link text-[#F8F7FC] hover:text-[#A78BFA] aria-[current=page]:text-[#A78BFA]"
+                        href="index.html">STORE</a>
                 </li>
 
                 <li>
                     <a href="../contact/index.html"
-                        class="site-nav-button rounded-lg bg-sky-300 text-slate-900 hover:bg-sky-500">CONTACT</a>
+                        class="site-nav-button rounded-lg bg-[#A78BFA] text-[#24113A] hover:bg-[#4B286D] hover:text-[#F8F7FC]">CONTACT</a>
                 </li>
 
             </ul>
@@ -322,13 +339,13 @@
 
 
     <!-- Hero Section -->
-    <header class="hero bg-sky-950">
+    <header class="hero bg-[#24113A]">
 
         <div class="hero-content">
 
-            <h1 class="text-sky-300 tracking-[-0.050em]">Store</h1>
+            <h1 class="text-[#A78BFA] tracking-[-0.050em]">Store</h1>
 
-            <h2 class="text-slate-300 tracking-[-0.025em]">
+            <h2 class="text-[#F8F7FC] tracking-[-0.025em]">
 A selection of hand-picked quality books from Amazon to enhance your web design, web development, digital business and programming skills.
             </h2>
 
@@ -339,10 +356,9 @@ A selection of hand-picked quality books from Amazon to enhance your web design,
     <main>
 
         <!-- Four Book Products -->
-        <section class="four-col four-col-cards-centre bg-slate-900">
+        <section class="four-col four-col-cards-centre bg-[#24113A]">
 
             <div class="four-col-grid">
-
 
                 <!-- Book 1 -->
                 <article class="four-col-card">
@@ -362,17 +378,17 @@ A selection of hand-picked quality books from Amazon to enhance your web design,
 
                     <div class="four-col-card-body">
 
-                        <h3 class="text-white italic">
+                        <h3 class="text-[#F8F7FC] italic">
 The Principles of Beautiful Web Design
                         </h3>
 
-                        <p class="text-white">Jason Beaird &amp; Alex Walker</p>
+                        <p class="text-[#F8F7FC]">Jason Beaird &amp; Alex Walker</p>
 
                         <div class="four-col-buttons">
 
                             <a href="https://www.amazon.ie/dp/1925836363/ref=nosim?tag=8126205-21"
                                 target="_blank" rel="noopener noreferrer"
-                                class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100">
+                                class="four-col-button rounded-lg bg-[#A78BFA] text-[#24113A] hover:bg-[#4B286D] hover:text-[#F8F7FC]">
 
                                 Learn more
 
@@ -401,17 +417,17 @@ The Principles of Beautiful Web Design
 
                     <div class="four-col-card-body">
 
-                        <h3 class="text-white italic">
-    Responsive Web Design
+                        <h3 class="text-[#F8F7FC] italic">
+        Responsive Web Design
                         </h3>
 
-                        <p class="text-white">Ben Frain</p>
+                        <p class="text-[#F8F7FC]">Ben Frain</p>
 
                         <div class="four-col-buttons">
 
                             <a href="https://www.amazon.ie/dp/1849693188/ref=nosim?tag=8126205-21"
                                 target="_blank" rel="noopener noreferrer"
-                                class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100">
+                                class="four-col-button rounded-lg bg-[#A78BFA] text-[#24113A] hover:bg-[#4B286D] hover:text-[#F8F7FC]">
 
                                 Learn more
 
@@ -432,7 +448,7 @@ The Principles of Beautiful Web Design
 
                             <img src="assets/img/book-3.png"
                                 alt="The Complete Website Planning Guide"
-                                loading="lazy" decoding="async">
+                                loading="lazy" decoding="async" width="300" height="372">
 
                         </a>
 
@@ -440,17 +456,16 @@ The Principles of Beautiful Web Design
 
                     <div class="four-col-card-body">
 
-                        <h3 class="text-white italic">
+                        <h3 class="text-[#F8F7FC] italic">
 The Complete Website Planning Guide
                         </h3>
-
-                        <p class="text-white">Darryl King</p>
+                        <p class="text-[#F8F7FC]">Darryl King</p>
 
                         <div class="four-col-buttons">
 
                             <a href="https://www.amazon.ie/dp/0648053709/ref=nosim?tag=8126205-21"
                                 target="_blank" rel="noopener noreferrer"
-                                class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100">
+                                class="four-col-button rounded-lg bg-[#A78BFA] text-[#24113A] hover:bg-[#4B286D] hover:text-[#F8F7FC]">
 
                                 Learn more
 
@@ -471,7 +486,7 @@ The Complete Website Planning Guide
 
                             <img src="assets/img/book-4.png"
                                 alt="Making Your Website Work"
-                                loading="lazy" decoding="async">
+                                loading="lazy" decoding="async" width="300" height="372">
 
                         </a>
 
@@ -479,17 +494,17 @@ The Complete Website Planning Guide
 
                     <div class="four-col-card-body">
 
-                        <h3 class="text-white italic">
+                        <h3 class="text-[#F8F7FC] italic">
     Making Your <br>Website Work
                         </h3>
 
-                        <p class="text-white">Gill Andrews</p>
+                        <p class="text-[#F8F7FC]">Gill Andrews</p>
 
                         <div class="four-col-buttons">
 
                             <a href="https://www.amazon.ie/dp/1706664680/ref=nosim?tag=8126205-21"
                                 target="_blank" rel="noopener noreferrer"
-                                class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100">
+                                class="four-col-button rounded-lg bg-[#A78BFA] text-[#24113A] hover:bg-[#4B286D] hover:text-[#F8F7FC]">
 
                                 Learn more
 
@@ -509,15 +524,15 @@ The Complete Website Planning Guide
     <!-- Footer -->
     <footer class="site-footer">
 
-        <div class="site-footer-main bg-sky-950">
+        <div class="site-footer-main bg-[#24113A]">
 
             <div class="site-footer-inner">
 
-                <p class="site-footer-name text-white font-bold">
+                <p class="site-footer-name text-[#F8F7FC] font-bold">
                     Mehak Imran
                 </p>
 
-                <p class="site-footer-tagline text-slate-300 italic">
+                <p class="site-footer-tagline text-[#F8F7FC] italic">
                     Frontend Developer
                 </p>
 
@@ -526,28 +541,28 @@ The Complete Website Planning Guide
                     <ul class="site-footer-links">
 
                         <li>
-                            <a class="site-footer-link text-sky-300 hover:text-sky-100"
-                                href="/dorset/projects-ui/project-store/">Home</a>
+                            <a class="site-footer-link text-[#A78BFA] hover:text-[#F8F7FC]"
+                                href="../index.html">Home</a>
                         </li>
 
                         <li>
                             <a href="../portfolio/index.html"
-                                class="site-footer-link text-sky-300 hover:text-sky-100">Portfolio</a>
+                                class="site-footer-link text-[#A78BFA] hover:text-[#F8F7FC]">Portfolio</a>
                         </li>
 
                         <li>
-                            <a class="site-footer-link text-sky-300 hover:text-sky-100"
-                                href="/dorset/projects-ui/project-store/sample/">Store</a>
+                            <a class="site-footer-link text-[#A78BFA] hover:text-[#F8F7FC]"
+                                href="index.html">Store</a>
                         </li>
 
                         <li>
                             <a href="../contact/index.html"
-                                class="site-footer-link text-sky-300 hover:text-sky-100">Contact</a>
+                                class="site-footer-link text-[#A78BFA] hover:text-[#F8F7FC]">Contact</a>
                         </li>
 
                         <li>
                             <a href="../privacy.html"
-                                class="site-footer-link text-sky-300 hover:text-sky-100">Legal &amp; Privacy</a>
+                                class="site-footer-link text-[#A78BFA] hover:text-[#F8F7FC]">Legal &amp; Privacy</a>
                         </li>
 
                     </ul>
@@ -560,7 +575,7 @@ The Complete Website Planning Guide
                     <li>
                         <a href="https://www.linkedin.com/"
                             aria-label="LinkedIn"
-                            class="text-sky-300 hover:text-sky-100">
+                            class="text-[#A78BFA] hover:text-[#F8F7FC]">
 
                             <svg class="site-footer-icon"
                                 xmlns="http://www.w3.org/2000/svg"
@@ -577,7 +592,7 @@ The Complete Website Planning Guide
                     <li>
                         <a href="https://github.com/"
                             aria-label="GitHub"
-                            class="text-sky-300 hover:text-sky-100">
+                            class="text-[#A78BFA] hover:text-[#F8F7FC]">
 
                             <svg class="site-footer-icon"
                                 xmlns="http://www.w3.org/2000/svg"
@@ -596,9 +611,9 @@ The Complete Website Planning Guide
         </div>
 
 
-        <div class="site-footer-bottom bg-slate-900">
+        <div class="site-footer-bottom bg-[#24113A]">
 
-            <p class="text-slate-200">
+            <p class="text-[#F8F7FC]">
                 Copyright © 2026 Mehak Imran. All rights reserved.
             </p>
 
@@ -612,15 +627,3 @@ The Complete Website Planning Guide
 
 </body>
 </html>
-
-HOME page
-
-Home
-"index.html"
-
-portfolio
-"portfolio/index.html"
-
-STORE
-"store/index.html"
-
